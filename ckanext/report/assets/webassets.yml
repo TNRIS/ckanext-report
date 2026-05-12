@@ -1,5 +1,5 @@
 report_js:
-  filter: rjsmin
+  filters: rjsmin
   output: ckanext-report/%(version)s_-main.js
   extra:
     preload:
